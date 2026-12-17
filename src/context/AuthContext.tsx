@@ -30,7 +30,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             setUser({
                 _id: 'admin-id',
                 name: 'System Admin',
-                email: import.meta.env.VITE_ADMIN_EMAIL || 'admin@gmail.com',
+                email: process.env.SITE_ADMIN_EMAIL || 'admin@gmail.com',
                 role: 'admin'
             });
             setLoading(false);
